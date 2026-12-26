@@ -1,0 +1,23 @@
+=== v1 ===
+You are the head of credit analytics. Using only the tables below, write a 150-word risk summary for the Chief Risk Officer, then give three recommendations. Do not add any number that is not in the tables.
+
+Part 1 and Part 3 summary tables (all rates on resolved loans unless stated):
+Portfolio: 270,299 loans, $4.17bn funded; 94,224 resolved; bad-loan rate 18.96% (6.61% on all loans); 63.06% of loans still Current.
+By grade (avg rate / bad-loan rate): A 7.24/5.81, B 10.85/12.27, C 14.41/20.94, D 18.81/28.48, E 22.03/38.12, F 25.77/46.15, G 28.39/48.14.
+By term: 36 months 15.0% (70.2% of loans), 60 months 31.4%.
+By purpose (avg rate / bad-loan rate): debt_consolidation 13.50/20.26, credit_card 11.70/15.96, small_business 15.22/27.19, moving 14.81/21.54, car 12.42/13.20.
+By income band (bad-loan rate): <45k 22.61, 45-60k 20.70, 60-75k 19.33, 75-100k 17.27, 100k+ 14.81.
+By region (bad-loan rate): Northeast 19.88, South 19.43, Midwest 19.21, West 17.49.
+Delinquent loans: 5,614; amount at risk $93.45M; 3,174 loans are Late 31-120 days.
+
+=== v2 ===
+You are the head of credit analytics. Using only the tables below, write a risk summary of 150 words (between 140 and 160) for the Chief Risk Officer, covering overall risk, the main drivers, pricing (interest rate against bad-loan rate), regions and delinquency. Then give three recommendations. Each recommendation must be a specific policy rule that cites a figure from the tables, for example a term or grade limit. Do not add any number that is not in the tables.
+
+Part 1 and Part 3 summary tables (all rates on resolved loans unless stated):
+Portfolio: 270,299 loans, $4.17bn funded; 94,224 resolved; bad-loan rate 18.96% (6.61% on all loans); 63.06% of loans still Current.
+By grade (avg rate / bad-loan rate): A 7.24/5.81, B 10.85/12.27, C 14.41/20.94, D 18.81/28.48, E 22.03/38.12, F 25.77/46.15, G 28.39/48.14.
+By term: 36 months 15.0% (70.2% of loans), 60 months 31.4%.
+By purpose (avg rate / bad-loan rate): debt_consolidation 13.50/20.26, credit_card 11.70/15.96, small_business 15.22/27.19, moving 14.81/21.54, car 12.42/13.20.
+By income band (bad-loan rate): <45k 22.61, 45-60k 20.70, 60-75k 19.33, 75-100k 17.27, 100k+ 14.81.
+By region (bad-loan rate): Northeast 19.88, South 19.43, Midwest 19.21, West 17.49.
+Delinquent loans: 5,614; amount at risk $93.45M; 3,174 loans are Late 31-120 days.

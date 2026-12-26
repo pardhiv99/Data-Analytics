@@ -1,0 +1,17 @@
+=== A2 v1 (schema only) ===
+Tables (MySQL; rates are decimals, 0.2295 = 22.95%):
+loan(loan_id, customer_id, loan_status, loan_amount, funded_amount, term_months, int_rate, installment, grade, issue_dt, issue_year, state, purpose, type)
+customer(customer_id, emp_title, emp_length, home_ownership, annual_inc, verification_status, zip_code, addr_state)
+state_region(state, subregion, region)
+
+Write SQL for: (1) the bad-loan rate of the portfolio; (2) average interest rate and default rate by grade; (3) loan count, average loan amount, average interest rate, average PTI and default rate by income band.
+
+=== A2 v2 (schema + definitions + rules) ===
+Tables (MySQL; rates are decimals, 0.2295 = 22.95%):
+loan(loan_id, customer_id, loan_status, loan_amount, funded_amount, term_months, int_rate, installment, grade, issue_dt, issue_year, state, purpose, type)
+customer(customer_id, emp_title, emp_length, home_ownership, annual_inc, verification_status, zip_code, addr_state)
+state_region(state, subregion, region)
+
+Definitions you must follow: bad loan = loan_status Charged Off or Default. Resolved loan = Fully Paid, Charged Off or Default. Bad-loan rate (headline) = bad loans / resolved loans; also show bad loans / all loans only to explain the gap. PTI = installment * 12 / annual_inc. Report rates as percentages. Income bands: under 45k, 45k to under 60k, 60k to under 75k, 75k to under 100k, 100k and above (use < for the upper edge). Exclude annual_inc = 0 from PTI work. Use CASE, a CTE and a JOIN on customer_id where needed; the SQL must run on MySQL 8.
+
+Write SQL for: (1) portfolio bad-loan rate on all loans and on resolved loans; (2) average interest rate and bad-loan rate by grade; (3) loan count, average loan amount, average interest rate, average PTI and bad-loan rate by income band.

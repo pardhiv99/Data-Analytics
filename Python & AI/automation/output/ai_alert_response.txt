@@ -1,0 +1,4 @@
+Weekly Delinquency Alert: 4,706 of 176,075 open loans are high-risk, representing $86.31 million at risk, with Late (31-120 days) accounting for 3,174 loans and $52.85 million.
+1. Prioritize overdue accounts: Focus immediate follow-ups on all 3,174 Late (31-120 days) loans to address the largest concentration of risk.
+2. Review high-risk exposure: Prioritize grades E, F and G, representing 2,048 loans and $43.18 million at risk. Their benchmark bad-loan rates range from 38.1% to 48.1%.
+3. Target state-level monitoring: Focus collection reviews on CA ($11.52 million), NY ($7.61 million) and TX ($7.36 million), the three largest state exposures. Also monitor FL ($6.67 million) closely.

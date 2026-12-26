@@ -1,0 +1,9 @@
+A3 results (student's own runs)
+
+v1 (130 words; target 150): all figures correct. No pricing. Recommendations general, no figures.
+v2 (139 words; target 140-160): all figures correct. Pricing covered. Recommendations cite figures:
+ 1. Limit new lending to Grades A-D (E 38.12%, F 46.15%, G 48.14%).
+ 2. Prefer 36-month loans, restrict 60-month (15.0% vs 31.4%).
+ 3. Prioritise collections on 3,174 loans Late 31-120 ($93.45M delinquent portfolio).
+Checks: 'Pricing broadly reflects this risk' overstates it (rates +21 points A to G; bad-loan rate +42 points).
+Limiting lending to A-D is a policy decision (removes 6.9% of loans), not a data result.

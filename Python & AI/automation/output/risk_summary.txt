@@ -1,0 +1,50 @@
+RISK SUMMARY - generated 20 Dec 2026
+Open loans reviewed: 176,075
+High-risk loans flagged: 4,706 (2.7% of open loans)
+Amount at risk: $86,313,575
+
+Rule: Late (31-120 days), OR grade E-G with PTI above 15% (open loans only).
+
+By status                      Loans    Amount at risk ($)
+Late (31-120 days)             3,174            52,846,975
+Current                        1,471            32,111,925
+In Grace Period                   45             1,035,600
+Late (16-30 days)                 16               319,075
+
+By grade                       Loans    Amount at risk ($)
+A                                175             2,714,525
+B                                651             9,833,850
+C                              1,033            16,778,000
+D                                799            13,810,000
+E                              1,407            29,018,325
+F                                472            10,425,550
+G                                169             3,733,325
+
+By state (top 10)              Loans    Amount at risk ($)
+CA                               627            11,524,525
+NY                               435             7,608,325
+TX                               393             7,363,000
+FL                               383             6,673,900
+NJ                               161             3,174,500
+IL                               166             3,098,350
+GA                               140             2,787,300
+OH                               133             2,619,225
+NC                               154             2,572,150
+PA                               148             2,529,525
+
+======================================================================
+READY-TO-PASTE LLM PROMPT
+======================================================================
+You are a senior loan officer at a consumer finance lender. Write a weekly delinquency alert for the loan-officer team.
+
+Definitions: a high-risk loan is an open loan that is Late (31-120 days), OR graded E-G with payment-to-income (PTI) above 15%. Amount at risk is the funded amount of those loans. Bad-loan rate = (Charged Off + Default) / resolved loans.
+
+Portfolio benchmark, bad-loan rate by grade: A 5.8%, B 12.3%, C 20.9%, D 28.5%, E 38.1%, F 46.1%, G 48.1%.
+
+This week's totals (aggregated, no customer data):
+- High-risk loans: 4,706 of 176,075 open loans; amount at risk $86,313,575.
+- By status: Late (31-120 days): 3,174 loans, $52,846,975; Current: 1,471 loans, $32,111,925; In Grace Period: 45 loans, $1,035,600; Late (16-30 days): 16 loans, $319,075.
+- By grade: grade A: 175 loans, $2,714,525; grade B: 651 loans, $9,833,850; grade C: 1,033 loans, $16,778,000; grade D: 799 loans, $13,810,000; grade E: 1,407 loans, $29,018,325; grade F: 472 loans, $10,425,550; grade G: 169 loans, $3,733,325.
+- Top 10 states by amount at risk: CA: 627 loans, $11,524,525; NY: 435 loans, $7,608,325; TX: 393 loans, $7,363,000; FL: 383 loans, $6,673,900; NJ: 161 loans, $3,174,500; IL: 166 loans, $3,098,350; GA: 140 loans, $2,787,300; OH: 133 loans, $2,619,225; NC: 154 loans, $2,572,150; PA: 148 loans, $2,529,525.
+
+Rules: use only the numbers above. Do not invent figures or causes. Write at most 120 words: one headline sentence, then three numbered actions for loan officers, naming specific states or statuses.
